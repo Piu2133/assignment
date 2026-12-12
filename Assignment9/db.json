@@ -1,0 +1,11 @@
+{
+  "blogs": [
+    {
+      "title": "My First Blog",
+      "content": "Hello! This is my first blog application using React JS. I am learning CRUD operations.",
+      "imageUrl": "",
+      "videoUrl": "",
+      "id": 1
+    }
+  ]
+}
